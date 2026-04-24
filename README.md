@@ -3,7 +3,8 @@
 Mini proyecto que analiza el catálogo de Netflix usando Python y lo ejecuta dentro de un contenedor Docker.
 
 ## Integrantes
-- [Andres Zapata]
+
+Andres Zapata y JUAN PABLO PEREZ HIGUITA
 
 ---
 
